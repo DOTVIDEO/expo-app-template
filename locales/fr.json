@@ -1,0 +1,39 @@
+{
+  "welcome": {
+    "title": "Bienvenue",
+    "subtitle": "Commencez avec votre nouvelle app",
+    "getStarted": "Commencer"
+  },
+  "auth": {
+    "enterEmail": "Entrez votre email",
+    "enterCode": "Entrez le code",
+    "emailSubtitle": "Nous vous enverrons un code de vérification",
+    "codeSubtitle": "Code envoyé à {{email}}",
+    "continue": "Continuer",
+    "verify": "Vérifier",
+    "changeEmail": "Changer d'email",
+    "error": "Erreur"
+  },
+  "home": {
+    "title": "Accueil",
+    "subtitle": "Bienvenue dans votre app"
+  },
+  "explore": {
+    "title": "Explorer",
+    "subtitle": "Découvrez du contenu"
+  },
+  "messages": {
+    "title": "Messages",
+    "subtitle": "Vos conversations"
+  },
+  "profile": {
+    "title": "Profil",
+    "settings": "Paramètres",
+    "signOut": "Déconnexion"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "account": "Compte",
+    "signOut": "Déconnexion"
+  }
+}
